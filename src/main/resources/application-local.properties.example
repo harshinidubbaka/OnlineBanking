@@ -1,0 +1,3 @@
+# Copy this file to application-local.properties and fill in your local values
+spring.datasource.password=your_mysql_password
+app.jwt.secret=your_base64_encoded_jwt_secret
